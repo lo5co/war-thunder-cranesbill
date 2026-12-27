@@ -183,7 +183,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*War Thunder · Updated 2026-12-26 · Shared under the MIT License*
+*War Thunder · Updated 2026-12-27 · Shared under the MIT License*
 
 
-Updated 2026-12-26.
+Updated 2026-12-27.
